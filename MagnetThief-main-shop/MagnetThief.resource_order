@@ -1,0 +1,12 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_button_parent","order":2,"path":"objects/obj_button_parent/obj_button_parent.yy",},
+    {"name":"obj_button_upgrade1","order":3,"path":"objects/obj_button_upgrade1/obj_button_upgrade1.yy",},
+    {"name":"obj_shop","order":1,"path":"objects/obj_shop/obj_shop.yy",},
+    {"name":"rm_shop","order":1,"path":"rooms/rm_shop/rm_shop.yy",},
+    {"name":"spr_button_pressed","order":3,"path":"sprites/spr_button_pressed/spr_button_pressed.yy",},
+    {"name":"spr_button","order":2,"path":"sprites/spr_button/spr_button.yy",},
+    {"name":"spr_shopbot","order":1,"path":"sprites/spr_shopbot/spr_shopbot.yy",},
+  ],
+}
